@@ -1,0 +1,3 @@
+# The library files are byte-hashed in their manifests (library.toml), and some have CRLF line
+# endings: Git keeps every file as it is.
+* -text
