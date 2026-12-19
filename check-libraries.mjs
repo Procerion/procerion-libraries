@@ -9,8 +9,9 @@
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const root = process.argv[2] ?? new URL(".", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1");
+const root = process.argv[2] ?? fileURLToPath(new URL(".", import.meta.url));
 const problems = [];
 let libraries = 0;
 let files = 0;
