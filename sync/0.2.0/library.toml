@@ -1,0 +1,49 @@
+schema_version = 1
+id = "org.procerion.library.sync"
+version = "0.2.0"
+name = "Procerion Sync"
+namespace = "Sync"
+compiler = "strucpp-0.8.1"
+license = "MIT"
+description = "Mutexes and semaphores for tasks on their own threads (IEC 61131-3:2025, 6.9), as one global instance or shared by name, with the function forms LOCK(m) and so on; needs Procerion Runtime v0.32.0 built with STruC++ 0.8.1."
+
+
+[[exports]]
+name = "MUTEX"
+file = "MUTEX.st"
+sha256 = "a5cadc69c84b2885395c1eb354659ef975a9f386881b06250318f0481e550345"
+
+[[exports]]
+name = "SEMA"
+file = "SEMA.st"
+sha256 = "75ce30b91fd2b57e6dfad6fd77a014c9c1ee7fa670e0b4d4cc9ae13840a11d86"
+
+[[exports]]
+name = "LOCK"
+file = "LOCK.st"
+sha256 = "5cbc68b9e92d3ad35713a762d24ff860a43b9d74304e1eff25de8a3ea6d49e3d"
+
+[[exports]]
+name = "TRYLOCK"
+file = "TRYLOCK.st"
+sha256 = "1a8335ef636645dbc28dd40b014b3331603d7bd9bc7011218ce4c8846ba6dd6d"
+
+[[exports]]
+name = "UNLOCK"
+file = "UNLOCK.st"
+sha256 = "fb830866a4bbb4b6db94e228467b93da24eb4d39f8286d58675857156591f40f"
+
+[[exports]]
+name = "ACQUIRE"
+file = "ACQUIRE.st"
+sha256 = "c26945ac5d6374e1cd39c49a7e3b634340869c82ada013c41e366f57f2cb7afd"
+
+[[exports]]
+name = "TRY_ACQUIRE"
+file = "TRY_ACQUIRE.st"
+sha256 = "137cea0bf7aabb3513d539e01a4add453c25c5bd1d683a7b3126577026f7be4a"
+
+[[exports]]
+name = "RELEASE"
+file = "RELEASE.st"
+sha256 = "b8befbecd4bb32840ce8c817873f8c7331d587d53999eb8fb0eeb13d3a59be93"

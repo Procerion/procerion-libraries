@@ -1,0 +1,13 @@
+schema_version = 1
+id = "org.procerion.library.energy.ev"
+version = "0.1.0"
+name = "Procerion Energy - EV charging"
+namespace = "Energy.EV"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "Shares the power the grid connection has left between up to 8 EV chargers: each gets its minimum current by priority or is paused, the rest equally up to each maximum, with a restart delay and a fallback when the meter value is missing."
+
+[[exports]]
+name = "FB_EV_POWER_ALLOCATION"
+file = "FB_EV_POWER_ALLOCATION.st"
+sha256 = "d162f16cb01838c1e7d453a03d34a8c82138863c28fc5ca1d418e18ae3ae7d18"

@@ -1,0 +1,13 @@
+schema_version = 1
+id = "org.procerion.library.wago-mpbus"
+version = "0.1.0"
+name = "Procerion WAGO MP-Bus"
+namespace = "WagoMpBus"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "MP-Bus master module 750-643 on the WAGO K-bus: initialization, module test, MP-Bus telegrams and function macros through the module's control and status bytes."
+
+[[exports]]
+name = "FB_MPBUS"
+file = "FB_MPBUS.st"
+sha256 = "9652658fddff6f9dffd2b3d4a244e624008904f5711171344a72dd78181c70ab"

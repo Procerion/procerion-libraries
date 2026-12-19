@@ -1,0 +1,18 @@
+schema_version = 1
+id = "org.procerion.library.foundation"
+version = "0.2.0"
+name = "Procerion Foundation"
+namespace = "Foundation"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "Digital input debounce and heartbeat timeout monitoring. P0 source library."
+
+[[exports]]
+name = "FB_DEBOUNCE"
+file = "FB_DEBOUNCE.st"
+sha256 = "9a22c8196e2bb83f94543dbc028e169505beb017074c9d100f751993e86c929f"
+
+[[exports]]
+name = "FB_WATCHDOG"
+file = "FB_WATCHDOG.st"
+sha256 = "67dd92c83ac9be8252c970985740573c329497ab57b7fee6370ba1cd0968cb85"

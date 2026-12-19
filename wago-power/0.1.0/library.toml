@@ -1,0 +1,18 @@
+schema_version = 1
+id = "org.procerion.library.wago-power"
+version = "0.1.0"
+name = "Procerion WAGO power measurement"
+namespace = "WagoPower"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "3-phase power measurement module 750-495 on the WAGO K-bus or behind a PROFINET coupler: voltages, currents, active, reactive and apparent power, frequency and cos phi in engineering units, and any four measured values by ID."
+
+[[exports]]
+name = "FB_POWER_495"
+file = "FB_POWER_495.st"
+sha256 = "330b6b12900cf27f407cd9123d7dbe8088ac8abe48b5eb8dddd4ca24d3b95285"
+
+[[exports]]
+name = "FB_POWER_495_VALUES"
+file = "FB_POWER_495_VALUES.st"
+sha256 = "67bded0ef6bc624c832e994e0194c83f3790aaa4d7b3c528cb38f3f1590aef9d"

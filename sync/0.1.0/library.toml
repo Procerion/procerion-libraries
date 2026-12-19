@@ -1,0 +1,19 @@
+schema_version = 1
+id = "org.procerion.library.sync"
+version = "0.1.0"
+name = "Procerion Sync"
+namespace = "Sync"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "Mutexes and semaphores for tasks on their own threads (IEC 61131-3:2025, 6.9); needs Procerion Runtime v0.32.0."
+
+
+[[exports]]
+name = "MUTEX"
+file = "MUTEX.st"
+sha256 = "30e2ab80f7dfa27243fb4af084e03dd4f3cc9baf2fe87d1782c60b27bce25548"
+
+[[exports]]
+name = "SEMA"
+file = "SEMA.st"
+sha256 = "0f34e18baa7cb31a42e131e5fd0ed77b1e1d7d8cb918b6110749130796e39480"

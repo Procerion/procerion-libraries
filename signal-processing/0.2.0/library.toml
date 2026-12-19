@@ -1,0 +1,18 @@
+schema_version = 1
+id = "org.procerion.library.signal-processing"
+version = "0.2.0"
+name = "Procerion Signal Processing"
+namespace = "Signal"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "REAL signal scaling with range diagnostics and hysteresis. P0 source library."
+
+[[exports]]
+name = "FB_HYSTERESIS"
+file = "FB_HYSTERESIS.st"
+sha256 = "28082ca3d68d407199f23c0adef49f07bfa8e1773e8026e3a600c9bd62572709"
+
+[[exports]]
+name = "FB_ANALOG_SCALE"
+file = "FB_ANALOG_SCALE.st"
+sha256 = "cebc7a87868547943a8db3579381a0396ce96224f847e9ead1da56141204f2e1"

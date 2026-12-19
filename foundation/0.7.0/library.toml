@@ -1,0 +1,38 @@
+schema_version = 1
+id = "org.procerion.library.foundation"
+version = "0.7.0"
+name = "Procerion Foundation"
+namespace = "Foundation"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "Foundation timing, alarms, pulse generation and explicit state transitions."
+
+[[exports]]
+name = "FB_DEBOUNCE"
+file = "FB_DEBOUNCE.st"
+sha256 = "2701f913fa3ab4d51aff34346e44754311b7f808c17811c1f3472c88bb55bd75"
+
+[[exports]]
+name = "FB_WATCHDOG"
+file = "FB_WATCHDOG.st"
+sha256 = "0261e62a804d1c4fc58f8faf7c9e1d29d16ce0e7c914dfcd2e08489dde8dbe65"
+
+[[exports]]
+name = "FB_RUNTIME_COUNTER"
+file = "FB_RUNTIME_COUNTER.st"
+sha256 = "f16e1ce0db5803d7ed645fa6b10b64032d4be03bd3e1453f850ba152c8c94033"
+
+[[exports]]
+name = "FB_ALARM"
+file = "FB_ALARM.st"
+sha256 = "152a6a4282bb0120a22dbb4512c1d42add4d2a65e5adc865662600c3c5953c78"
+
+[[exports]]
+name = "FB_PULSE_GENERATOR"
+file = "FB_PULSE_GENERATOR.st"
+sha256 = "36bed50b04eef6103422f0b98e96a80a65d8aa2059f3603ecbb91b5d7c850ddb"
+
+[[exports]]
+name = "FB_STATE_MACHINE"
+file = "FB_STATE_MACHINE.st"
+sha256 = "a44f2aad6937dd6d0276f7d347d1e0d933c9c41d09c2cf934fa1b0bcc21da6f3"

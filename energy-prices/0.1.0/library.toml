@@ -1,0 +1,18 @@
+schema_version = 1
+id = "org.procerion.library.energy.prices"
+version = "0.1.0"
+name = "Procerion Energy Prices"
+namespace = "Energy.Prices"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "A checked price series from the PLC's data sources (up to 192 periods, last approved series kept) and a charging plan in the cheapest periods before a deadline."
+
+[[exports]]
+name = "FB_PRICE_SERIES"
+file = "FB_PRICE_SERIES.st"
+sha256 = "9ebb0a802753b9d6bed6b1f492e66e6be381ed23db437ab5f9a7a5b28a3ff474"
+
+[[exports]]
+name = "FB_PRICE_OPTIMIZER"
+file = "FB_PRICE_OPTIMIZER.st"
+sha256 = "c75874b8bc3ee4653ec7e7a85336edfce7170d5bb345833296126b2c8115aee6"

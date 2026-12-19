@@ -1,0 +1,38 @@
+schema_version = 1
+id = "org.procerion.library.wago-serial"
+version = "0.1.0"
+name = "Procerion WAGO Serial"
+namespace = "WagoSerial"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "Serial interface modules on the WAGO K-bus (750-650, 750-652): initialization, sending and receiving through the module's control and status bytes."
+
+[[exports]]
+name = "FB_SERIAL"
+file = "FB_SERIAL.st"
+sha256 = "4a42f9151dd6c77131b09bf6629c7670990082f01d03741962c52d77653657c9"
+
+[[exports]]
+name = "FB_SERIAL_4"
+file = "FB_SERIAL_4.st"
+sha256 = "f60c23ff3eb695aa4df85b409164beb398b51d08788a8584ed507a7b6f2e18ef"
+
+[[exports]]
+name = "FB_SERIAL_6"
+file = "FB_SERIAL_6.st"
+sha256 = "84aefd5653c1dd04d98f5775e8538ac33bcc1901f3a4491bc72df4de93969b6d"
+
+[[exports]]
+name = "FB_SERIAL_8"
+file = "FB_SERIAL_8.st"
+sha256 = "d50b46b80627a4b67794826a3c1e18307af04bfeb844de052165cfe5d2b2a792"
+
+[[exports]]
+name = "FB_SERIAL_24"
+file = "FB_SERIAL_24.st"
+sha256 = "e73bba6b89e263e1247b395781cd478897caa277d60414977d9dae293f3fb0fb"
+
+[[exports]]
+name = "FB_SERIAL_48"
+file = "FB_SERIAL_48.st"
+sha256 = "f7144189bd95bdaf6598b46e9a5a22f3c4fdbfe657b5daee47fda1fb06c3a0c4"

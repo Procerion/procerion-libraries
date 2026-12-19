@@ -1,0 +1,33 @@
+schema_version = 1
+id = "org.procerion.library.foundation"
+version = "0.5.0"
+name = "Procerion Foundation"
+namespace = "Foundation"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "Debounce, watchdog, runtime counter, delayed alarm and deterministic pulse generator."
+
+[[exports]]
+name = "FB_DEBOUNCE"
+file = "FB_DEBOUNCE.st"
+sha256 = "9a22c8196e2bb83f94543dbc028e169505beb017074c9d100f751993e86c929f"
+
+[[exports]]
+name = "FB_WATCHDOG"
+file = "FB_WATCHDOG.st"
+sha256 = "67dd92c83ac9be8252c970985740573c329497ab57b7fee6370ba1cd0968cb85"
+
+[[exports]]
+name = "FB_RUNTIME_COUNTER"
+file = "FB_RUNTIME_COUNTER.st"
+sha256 = "c16e80b841bf0ed12456d13e3b8e133751e46628fdf40a473cb20605f838c41b"
+
+[[exports]]
+name = "FB_ALARM"
+file = "FB_ALARM.st"
+sha256 = "a95cd467abfd574c7db9512a7fbcf24ad023ae23c37a985275ce89dd3eb2ab42"
+
+[[exports]]
+name = "FB_PULSE_GENERATOR"
+file = "FB_PULSE_GENERATOR.st"
+sha256 = "1ca884defea928687bd8daa1fa27d5d09b975fb32deb2bf6cad1a0204c8a608c"

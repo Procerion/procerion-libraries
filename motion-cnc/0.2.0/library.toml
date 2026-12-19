@@ -1,0 +1,18 @@
+schema_version = 1
+id = "org.procerion.library.motion-cnc"
+version = "0.2.0"
+name = "Procerion Motion / CNC"
+namespace = "MotionCnc"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "STEP/DIR sequencing and a spindle command and feedback handshake."
+
+[[exports]]
+name = "FB_STEP_DIR_SEQUENCE"
+file = "FB_STEP_DIR_SEQUENCE.st"
+sha256 = "72a7a58dd8cfb2c4f3919403bda7338d915528eb07f567ad14a1266108d12614"
+
+[[exports]]
+name = "FB_SPINDLE_COMMAND"
+file = "FB_SPINDLE_COMMAND.st"
+sha256 = "d479f08dabd5bb72a19db65364f2d2c2d91e46df92f9ad4e2fe44c3bab4caa08"

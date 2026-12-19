@@ -1,0 +1,28 @@
+schema_version = 1
+id = "org.procerion.library.energy.solar-pv"
+version = "0.4.0"
+name = "Procerion Energy - Solar & PV"
+namespace = "Energy.SolarPV"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "Grid limits, period-demand tracking, battery dispatch and remaining-budget peak shaving."
+
+[[exports]]
+name = "FB_GRID_POWER_LIMIT"
+file = "FB_GRID_POWER_LIMIT.st"
+sha256 = "2dd0a522c9c600c3f1520e61d4c82cce9bff578a5ab313aacfef10713c510a30"
+
+[[exports]]
+name = "FB_DEMAND_TRACKER"
+file = "FB_DEMAND_TRACKER.st"
+sha256 = "8b6cd58bc8c6c840f2f0fb6761530581e47644d2f081414c94c164f51edc768b"
+
+[[exports]]
+name = "FB_BATTERY_DISPATCH"
+file = "FB_BATTERY_DISPATCH.st"
+sha256 = "30175742659dcdf493caf25409a649a32c45b913c312440e2fe8fa6187d7b8b7"
+
+[[exports]]
+name = "FB_PEAK_SHAVING"
+file = "FB_PEAK_SHAVING.st"
+sha256 = "2aea02ea040d437189e3ef7f5f07f6f2d90e807fea23d65f6f31761dbf7dd567"

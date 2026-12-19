@@ -1,0 +1,18 @@
+schema_version = 1
+id = "org.procerion.library.energy.solar-pv"
+version = "0.2.0"
+name = "Procerion Energy - Solar & PV"
+namespace = "Energy.SolarPV"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "Grid-import reduction and explicit-period energy/demand tracking with caller-supplied forecast."
+
+[[exports]]
+name = "FB_GRID_POWER_LIMIT"
+file = "FB_GRID_POWER_LIMIT.st"
+sha256 = "2dd0a522c9c600c3f1520e61d4c82cce9bff578a5ab313aacfef10713c510a30"
+
+[[exports]]
+name = "FB_DEMAND_TRACKER"
+file = "FB_DEMAND_TRACKER.st"
+sha256 = "8b6cd58bc8c6c840f2f0fb6761530581e47644d2f081414c94c164f51edc768b"

@@ -1,0 +1,18 @@
+schema_version = 1
+id = "org.procerion.library.ams-han"
+version = "0.1.0"
+name = "Procerion AMS HAN"
+namespace = "AmsHan"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "HAN port of smart electricity meters (AMS): HDLC frames with checksums and DLMS/COSEM push messages decoded to power, current, voltage and energy (Aidon, Kamstrup, Kaifa)."
+
+[[exports]]
+name = "FB_HAN_FRAME"
+file = "FB_HAN_FRAME.st"
+sha256 = "58dbb0dac2a65f2fb97bbc3511c5533a20c72bd104f3ada71e1d81af8c86bde1"
+
+[[exports]]
+name = "FB_HAN_DECODE"
+file = "FB_HAN_DECODE.st"
+sha256 = "bf35f39f3c1c06be2143c72e142dde6d69c78ed891c93872dbd0d6eae991aa02"

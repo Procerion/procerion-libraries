@@ -1,0 +1,29 @@
+schema_version = 1
+id = "org.procerion.library.mbus"
+version = "0.2.0"
+name = "Procerion M-Bus"
+namespace = "MBus"
+compiler = "strucpp-0.8.1"
+license = "MIT"
+description = "An M-Bus master (EN 13757-2/-3) for water, heat, gas and electricity meters through a level converter: a list of up to 16 meters read every interval, or one request at a time by primary or secondary address over several telegrams, ping and a new primary address, with the records decoded into values in one unit per quantity; works with FB_SERIAL_PORT or a serial module."
+
+
+[[exports]]
+name = "FB_MBUS_METERS"
+file = "FB_MBUS_METERS.st"
+sha256 = "bc9ffaa31e18c6db3654f52b2ccec5518e4d18df06be54f89bcee2a4744dcc9b"
+
+[[exports]]
+name = "FB_MBUS_MASTER"
+file = "FB_MBUS_MASTER.st"
+sha256 = "82c00350c5fcf2f7d413c254e020540e873bdfee2c5fd5ec703f6451eeab3c97"
+
+[[exports]]
+name = "FB_MBUS_DECODE"
+file = "FB_MBUS_DECODE.st"
+sha256 = "6f86c191cd2f2853d9afd8f4793156b986eed941b892ce553e5030151d9b8eb9"
+
+[[exports]]
+name = "FB_MBUS_FRAME"
+file = "FB_MBUS_FRAME.st"
+sha256 = "d2277712be293abadb076500679b2626bcdbd033d24293bff41d9b655560efe4"

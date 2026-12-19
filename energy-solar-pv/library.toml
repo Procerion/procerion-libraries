@@ -1,0 +1,13 @@
+schema_version = 1
+id = "org.procerion.library.energy.solar-pv"
+version = "0.1.0"
+name = "Procerion Energy - Solar & PV"
+namespace = "Energy.SolarPV"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "Incremental grid-import reduction calculation with capacity limits and unserved demand."
+
+[[exports]]
+name = "FB_GRID_POWER_LIMIT"
+file = "FB_GRID_POWER_LIMIT.st"
+sha256 = "2dd0a522c9c600c3f1520e61d4c82cce9bff578a5ab313aacfef10713c510a30"

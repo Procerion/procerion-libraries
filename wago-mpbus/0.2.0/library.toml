@@ -1,0 +1,38 @@
+schema_version = 1
+id = "org.procerion.library.wago-mpbus"
+version = "0.2.0"
+name = "Procerion WAGO MP-Bus"
+namespace = "WagoMpBus"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "MP-Bus master module 750-643 on the WAGO K-bus: a master with a job queue and blocks for Belimo VAV controllers, constant volume, dampers and single commands, on top of the module protocol."
+
+[[exports]]
+name = "FB_MPBUS_MASTER"
+file = "FB_MPBUS_MASTER.st"
+sha256 = "6481e4ed5fe69e2ff9eaa30956af176f58488ae9c77e0004eb132afad08228ff"
+
+[[exports]]
+name = "FB_MPBUS_VAV"
+file = "FB_MPBUS_VAV.st"
+sha256 = "dd7b6cf82649a40928f23a855f07c42629ec25504da8553f47941c6694075d72"
+
+[[exports]]
+name = "FB_MPBUS_CAV"
+file = "FB_MPBUS_CAV.st"
+sha256 = "548bf7896e2ee0722b9f9b5be65e5db2011bd9316dc030bf4f4f2957d8528100"
+
+[[exports]]
+name = "FB_MPBUS_DAMPER"
+file = "FB_MPBUS_DAMPER.st"
+sha256 = "f6ea01455f0ea4f1a65386da5e526c639ec000ee00d2407f50d45923e87b9199"
+
+[[exports]]
+name = "FB_MPBUS_COMMAND"
+file = "FB_MPBUS_COMMAND.st"
+sha256 = "ea87827670f7db7fca325daa09bfe55dc145b678dbc3442f2fb599948f07e19e"
+
+[[exports]]
+name = "FB_MPBUS"
+file = "FB_MPBUS.st"
+sha256 = "3a1c9c9078560ba21998d12fff4ab4321a0320b8e0b9ca084a6565f08509ae51"

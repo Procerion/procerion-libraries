@@ -1,0 +1,13 @@
+schema_version = 1
+id = "org.procerion.library.control"
+version = "0.1.0"
+name = "Procerion Control"
+namespace = "Control"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "Two-unit lead/lag selection with availability, idle rotation and explicit demand status."
+
+[[exports]]
+name = "FB_LEAD_LAG"
+file = "FB_LEAD_LAG.st"
+sha256 = "cd316e0c553ec1c00c1c98dcee6d5e0ba3adef161ee54924928f0497e99287a6"

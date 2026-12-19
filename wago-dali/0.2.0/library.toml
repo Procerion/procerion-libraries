@@ -1,0 +1,13 @@
+schema_version = 1
+id = "org.procerion.library.wago-dali"
+version = "0.2.0"
+name = "Procerion WAGO DALI"
+namespace = "WagoDali"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "DALI Multi-Master 753-647 on the WAGO K-bus in Easy mode: switching, dimming and scenes for short addresses, groups and broadcast, with ON and error status."
+
+[[exports]]
+name = "FB_DALI_EASY"
+file = "FB_DALI_EASY.st"
+sha256 = "821060d4f0570ddd837e3aba20ae21f3f3a76bcf5fd95eda4a9a73c519fedc1a"

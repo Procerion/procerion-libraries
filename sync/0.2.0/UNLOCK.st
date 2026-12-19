@@ -1,0 +1,7 @@
+(* UNLOCK(M) is M.UNLOCK() (IEC 61131-3:2025, 6.9): gives the lock back. See MUTEX. *)
+FUNCTION UNLOCK : BOOL
+VAR_IN_OUT
+    M : MUTEX;
+END_VAR
+UNLOCK := M.UNLOCK();
+END_FUNCTION

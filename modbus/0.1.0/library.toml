@@ -1,0 +1,39 @@
+schema_version = 1
+id = "org.procerion.library.modbus"
+version = "0.1.0"
+name = "Procerion Modbus"
+namespace = "Modbus"
+compiler = "strucpp-0.8.1"
+license = "MIT"
+description = "A Modbus master run by the program, one request at a time: Modbus RTU on a serial line or Modbus TCP, functions 1-6, 15 and 16, with retries, exceptions and checksums, and functions for REAL and DINT values in two registers in either word order; works with FB_SERIAL_PORT or a serial module."
+
+
+[[exports]]
+name = "FB_MODBUS_MASTER"
+file = "FB_MODBUS_MASTER.st"
+sha256 = "dc6239b26cdde3fe8c46b964126902bdd218024d866c032ce0a29800b2883106"
+
+[[exports]]
+name = "MB_TO_REAL"
+file = "MB_TO_REAL.st"
+sha256 = "020d103b7dac8c9ccebbe336633cc05cb1d58a9a9a7cd713886677fffb43c704"
+
+[[exports]]
+name = "MB_TO_DINT"
+file = "MB_TO_DINT.st"
+sha256 = "79f8cdf8d4e139b7c32715b640e473b68d3e40fab73aec6546f9fc88b95e0952"
+
+[[exports]]
+name = "MB_TO_UDINT"
+file = "MB_TO_UDINT.st"
+sha256 = "ad9cce8f1b840ac399f54c14dc849c9e2cc3215a16b3e772972bbbf46bd0efa3"
+
+[[exports]]
+name = "MB_REAL_WORD"
+file = "MB_REAL_WORD.st"
+sha256 = "46873c5eb95abd537332216fbb3a24970c3d0d59b0b19a006efd8e96d5df35db"
+
+[[exports]]
+name = "MB_DINT_WORD"
+file = "MB_DINT_WORD.st"
+sha256 = "1aaf45470318fa64a0e1e74f95959f833f5112059835b5c1530fa5c56a280e0d"

@@ -1,0 +1,21 @@
+schema_version = 1
+id = "org.procerion.library.ev-chargers"
+version = "0.2.0"
+name = "Procerion EV chargers"
+namespace = "EvChargers"
+compiler = "strucpp-0.8.1"
+license = "MIT"
+description = "EV chargers controlled from the program over Modbus TCP: a Vestel EVC04 (also sold as Malmbergs EVC04) gets its charging current and alive signal every second, with failsafe settings, and gives its state, cable, current, power, meter and session, or with ReadOnly only reads it for a charger an OCPP central system controls; uses the serial and modbus libraries, which Studio adds with it."
+
+[[exports]]
+name = "FB_VESTEL_EVC04"
+file = "FB_VESTEL_EVC04.st"
+sha256 = "661eb2a193caf633ea682cf459003a7fb22d3b479d5ebe09e7dfa58631241192"
+
+[[requires]]
+id = "org.procerion.library.serial"
+version = "0.1.0"
+
+[[requires]]
+id = "org.procerion.library.modbus"
+version = "0.3.0"

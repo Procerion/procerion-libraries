@@ -1,0 +1,39 @@
+schema_version = 1
+id = "org.procerion.library.mbus"
+version = "0.4.0"
+name = "Procerion M-Bus"
+namespace = "MBus"
+compiler = "strucpp-0.8.1"
+license = "MIT"
+description = "An M-Bus master (EN 13757-2/-3) for water, heat, gas and electricity meters through a level converter: a list of up to 16 meters read every interval, or one request at a time by primary or secondary address over several telegrams, ping and a new primary address, with the records decoded into values in one unit per quantity, and the inputs of a Relay AnDi A/D converter, read and configured; works with FB_SERIAL_PORT or a serial module."
+
+
+[[exports]]
+name = "FB_MBUS_METERS"
+file = "FB_MBUS_METERS.st"
+sha256 = "5877614aac1c9f6fcfc3590f7096d377113b880103442b59f2dfd20fec8b3f2d"
+
+[[exports]]
+name = "FB_MBUS_MASTER"
+file = "FB_MBUS_MASTER.st"
+sha256 = "9d03d8a351deb127635a71e4f55932b86b2b3b670dae1c72203a58ae155a84e0"
+
+[[exports]]
+name = "FB_MBUS_DECODE"
+file = "FB_MBUS_DECODE.st"
+sha256 = "072fb0ade6bfba943c36c32719cf43feaa8d636b13b84332d3864e005d36092b"
+
+[[exports]]
+name = "FB_MBUS_ANDI"
+file = "FB_MBUS_ANDI.st"
+sha256 = "66c4160ef7ed95ef2dafc1d1edc289384e4f0b13ac259dc6fa7d73dcce4e9161"
+
+[[exports]]
+name = "FB_MBUS_ANDI_SETUP"
+file = "FB_MBUS_ANDI_SETUP.st"
+sha256 = "8ec98202dd1a77446d7fff685633edf30bf078a5eae0b86203b83fbf24e66382"
+
+[[exports]]
+name = "FB_MBUS_FRAME"
+file = "FB_MBUS_FRAME.st"
+sha256 = "45d1b894b37fc49527fe12c960446eb978ce42aebe5e5c257575fb5e7a5d445a"

@@ -1,0 +1,7 @@
+(* ACQUIRE(S) is S.ACQUIRE() (IEC 61131-3:2025, 6.9): waits while the count is 0. See SEMA. *)
+FUNCTION ACQUIRE : BOOL
+VAR_IN_OUT
+    S : SEMA;
+END_VAR
+ACQUIRE := S.ACQUIRE();
+END_FUNCTION

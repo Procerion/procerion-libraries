@@ -1,0 +1,14 @@
+schema_version = 1
+id = "org.procerion.library.serial"
+version = "0.1.0"
+name = "Procerion Serial"
+namespace = "Serial"
+compiler = "strucpp-0.8.1"
+license = "MIT"
+description = "A serial port of the PLC (the PFC200's own /dev/serial, a USB adapter, a COM port) or a serial-to-Ethernet converter over TCP, read and written by the program without waiting; needs a program built by the Procerion Runtime adapter 0.11.2 (runtime v0.82.0) with STruC++ 0.8.1."
+
+
+[[exports]]
+name = "FB_SERIAL_PORT"
+file = "FB_SERIAL_PORT.st"
+sha256 = "cbf2df565fea84125d8bf5dfc6c1003e59f53cbe599bf382fe47ed5fc9ac5001"

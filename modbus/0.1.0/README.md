@@ -1,0 +1,76 @@
+# Procerion Modbus 0.1.0
+
+A Modbus master run by the PLC program, one request at a time: Modbus RTU on a serial line
+(RS-485 or RS-232) or Modbus TCP. Use it when the program itself decides what to ask and when,
+for example an energy meter read every second, a heat pump's setpoint written when it changes,
+or a device behind a serial module. For a fixed list of points read every cycle, the runtime's
+own Modbus (the device view and the PLC services) needs no program code.
+
+Like the M-Bus master it does not own the line. Call it every cycle with the bytes the port
+gave (`RxData`/`RxCount`) and pass `Send`, `TxData` and `TxCount` to the port:
+- `FB_SERIAL_PORT` (library `serial`): the PFC200's own `/dev/serial`, a USB adapter, a COM port,
+  or `tcp://address:port` for a serial-to-Ethernet converter (RTU framing) or a Modbus TCP device
+  (with `Tcp := TRUE`, usually port 502).
+- A serial module from `wago-serial` (`FB_SERIAL_4` …): clear its receive buffer the call after the
+  bytes are taken (`RxClear := Port.RxCount > 0`).
+
+## FB_MODBUS_MASTER
+
+A rising edge on `Execute` starts a request; `Busy` is TRUE until `Done` or `Error`. The block
+keeps the function, address, quantity and unit it started with, so the inputs may change while
+it is busy.
+
+| FunctionCode | | |
+|---|---|---|
+| 1 | read coils | `Quantity` 1–256 → `Bits[0..Quantity-1]` |
+| 2 | read discrete inputs | `Quantity` 1–256 → `Bits[0..Quantity-1]` |
+| 3 | read holding registers | `Quantity` 1–125 → `Registers[0..Quantity-1]` |
+| 4 | read input registers | `Quantity` 1–125 → `Registers[0..Quantity-1]` |
+| 5 | write one coil | `Coils[0]` |
+| 6 | write one register | `Values[0]` |
+| 15 | write coils | `Coils[0..Quantity-1]`, `Quantity` 1–256 |
+| 16 | write registers | `Values[0..Quantity-1]`, `Quantity` 1–123 |
+
+- `Address` is the protocol address 0–65535. A data sheet that numbers registers from 40001 or
+  30001 usually means address 0 for its first one.
+- `Unit` 1–247 is the slave. Unit 0 sends a write to every slave on an RTU line and waits for no
+  answer. With Modbus TCP, `Unit` is the unit identifier a gateway uses (often 1 or 255).
+- RTU: the silence before each request is at least 3.5 characters at `Baud`; `Pause` makes it
+  longer for a slow device. The rest of a broken answer is waited out before a new request.
+- `Timeout` (T#1s) runs from the request and again from each byte received. A request without an
+  answer, or with a broken one, is sent again `Retries` (2) times.
+- ErrorId: 1 the inputs, 2 no answer, 3 an exception from the slave (`ExceptionCode`: 1 illegal
+  function, 2 illegal data address, 3 illegal data value, 4 device failure, 6 busy, 11 no answer
+  from the device behind a gateway), 4 broken answers (a wrong checksum, another unit, function
+  or length). `ChecksumErrors` counts answers with a wrong CRC.
+
+## 32-bit values
+
+Many devices hold a REAL or a DINT in two registers. Most put the high word first, in the register
+with the lower address; a data sheet that calls the order CDAB, "word swapped" or "little-endian
+words" needs `Swap := TRUE`.
+
+- `MB_TO_REAL(First, Second, Swap)`, `MB_TO_DINT(…)`, `MB_TO_UDINT(…)`: the value from two
+  registers, `First` at the lower address.
+- `MB_REAL_WORD(Value, Index, Swap)`, `MB_DINT_WORD(…)`: register `Index` (0 or 1) of a value, for
+  a write with function 16.
+
+## Example
+
+`Main.st` reads a meter's power every second on `/dev/serial` and writes a setpoint when it
+changes.
+
+## Status
+
+Tested in `crates/procerion-runtime/tests/modbus.rs` against a simulated slave over TCP on
+127.0.0.1, through `FB_SERIAL_PORT`, with RTU framing and with Modbus TCP framing:
+- every function
+- the frames byte for byte (CRC, MBAP header)
+- answers that come in parts
+- an exception
+- a unit that does not answer
+- a spoilt checksum asked for again
+- a broadcast
+- the conversions
+
+The program builds for linux-arm. It has not run against a real device yet.

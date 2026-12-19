@@ -1,0 +1,43 @@
+schema_version = 1
+id = "org.procerion.library.motion-cnc"
+version = "0.7.0"
+name = "Procerion Motion / CNC"
+namespace = "MotionCnc"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "STEP/DIR sequencing and drive handshakes for spindle commands, homing, positioning, manual jog and exclusive axis mode permits."
+
+[[exports]]
+name = "FB_STEP_DIR_SEQUENCE"
+file = "FB_STEP_DIR_SEQUENCE.st"
+sha256 = "72a7a58dd8cfb2c4f3919403bda7338d915528eb07f567ad14a1266108d12614"
+
+[[exports]]
+name = "FB_SPINDLE_COMMAND"
+file = "FB_SPINDLE_COMMAND.st"
+sha256 = "d479f08dabd5bb72a19db65364f2d2c2d91e46df92f9ad4e2fe44c3bab4caa08"
+
+[[exports]]
+name = "FB_AXIS_HOME_COMMAND"
+file = "FB_AXIS_HOME_COMMAND.st"
+sha256 = "918e9f3ddf4b5729431f323172a99ea283bad832c4c144501d10f5a43f67d536"
+
+[[exports]]
+name = "FB_AXIS_MOVE_ABSOLUTE"
+file = "FB_AXIS_MOVE_ABSOLUTE.st"
+sha256 = "0f3b1de5d05cdc9075b49d4a10ed9cf96eeb676fdd99e6e21dd533172856d075"
+
+[[exports]]
+name = "FB_AXIS_MOVE_RELATIVE"
+file = "FB_AXIS_MOVE_RELATIVE.st"
+sha256 = "3f122d04447177eb86e2295f2b748ebf0c905119e00e0bb5d69ea0a95b1c6448"
+
+[[exports]]
+name = "FB_AXIS_JOG_COMMAND"
+file = "FB_AXIS_JOG_COMMAND.st"
+sha256 = "6d44fa1c539fd90c3971fa9e85c7a92a036b897f39bea66567352a936a283c61"
+
+[[exports]]
+name = "FB_AXIS_MODE_ARBITER"
+file = "FB_AXIS_MODE_ARBITER.st"
+sha256 = "f6fbfb84c524332cc58b34647aab312f8305a1b172bddfcefefb04054debbf6b"

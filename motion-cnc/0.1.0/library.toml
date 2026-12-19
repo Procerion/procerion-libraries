@@ -1,0 +1,13 @@
+schema_version = 1
+id = "org.procerion.library.motion-cnc"
+version = "0.1.0"
+name = "Procerion Motion / CNC"
+namespace = "MotionCnc"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "STEP/DIR sequence control with an independent pulse source."
+
+[[exports]]
+name = "FB_STEP_DIR_SEQUENCE"
+file = "FB_STEP_DIR_SEQUENCE.st"
+sha256 = "72a7a58dd8cfb2c4f3919403bda7338d915528eb07f567ad14a1266108d12614"
