@@ -1,0 +1,13 @@
+schema_version = 1
+id = "org.procerion.library.data.series"
+version = "0.1.0"
+name = "Procerion Data Series"
+namespace = "Data.Series"
+compiler = "strucpp-0.7.0"
+license = "MIT"
+description = "A checked time series from the PLC's data sources (up to 192 points, last approved series kept): the value now and ahead, held or interpolated, and minimum, maximum, mean and sum over a window. For weather and pollen forecasts, tides and other series."
+
+[[exports]]
+name = "FB_TIME_SERIES"
+file = "FB_TIME_SERIES.st"
+sha256 = "0f186d1bed05f1b514aab78df4923c084dc45b1d2cc342991be729923ca45064"

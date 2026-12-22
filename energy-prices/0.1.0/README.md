@@ -18,7 +18,7 @@ OpenPLC with a clock of one's own.
 
 ## From a data source
 
-In the Data Sources editor, *Add price series…* on a web source fills in the four values for
+In the Data Sources editor, *Add series … → Price periods* on a web source fills in the four values for
 an `FB_PRICE_SERIES` instance: the start, end and price of each element of the answer's array
 (count 192, first 1) and `Count` from the number of elements. For a service that answers
 `[{"time_start": "...", "time_end": "...", "NOK_per_kWh": 0.71}, ...]` the pointers are the
