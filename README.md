@@ -33,8 +33,8 @@ gives. CI runs it on every push.
 
 ## Licence
 
-MIT ([LICENSE](LICENSE)). Contributions are welcome under the Harmony CLA of the
-main repository; see its
+MIT ([LICENSE](LICENSE)). Contributions are welcome under the same licence; see the
+main repository's
 [CONTRIBUTING.md](https://github.com/Procerion/procerion/blob/main/CONTRIBUTING.md).
 
 Vendor and product names (WAGO, Belimo, Vestel, Kamstrup, Aidon, Kaifa and
