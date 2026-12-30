@@ -2,7 +2,8 @@
 
 The IEC 61131-3 Structured Text libraries of [Procerion](https://github.com/Procerion/procerion):
 function blocks and functions for control, signal processing, energy prices and
-EV charging, serial ports, Modbus RTU/TCP, M-Bus, AMS HAN meters, mutexes, and
+EV charging, serial ports, Modbus RTU/TCP, M-Bus, AMS HAN meters, model railways
+(DCC, Z21 LAN protocol), mutexes, and
 WAGO special modules (DALI, MP-Bus, serial, power measurement).
 
 Every library is a folder `<name>/<version>/` with its ST sources, a
@@ -37,6 +38,6 @@ MIT ([LICENSE](LICENSE)). Contributions are welcome under the same licence; see 
 main repository's
 [CONTRIBUTING.md](https://github.com/Procerion/procerion/blob/main/CONTRIBUTING.md).
 
-Vendor and product names (WAGO, Belimo, Vestel, Kamstrup, Aidon, Kaifa and
+Vendor and product names (WAGO, Belimo, Vestel, Kamstrup, Aidon, Kaifa, Z21, YaMoRC and
 others) are trademarks of their owners. The libraries are written from public
 documentation; no vendor code is copied.

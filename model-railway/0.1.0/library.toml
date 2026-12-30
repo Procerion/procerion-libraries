@@ -1,0 +1,52 @@
+schema_version = 1
+id = "org.procerion.library.model-railway"
+version = "0.1.0"
+name = "Procerion Model railway"
+namespace = "ModelRailway"
+compiler = "strucpp-0.8.1"
+license = "MIT"
+description = "A digital model railway (DCC) run from the PLC through a command station that speaks the Z21 LAN protocol (Roco/Fleischmann Z21, YaMoRC YD7001 and others): locomotives, turnouts, signals and track feedback, and automation with block sections, trains on routes with station stops, and a level crossing; uses the serial library (udp://), which Studio adds with it. Not tried on a real railway yet."
+
+[[exports]]
+name = "FB_Z21"
+file = "FB_Z21.st"
+sha256 = "17855946a6c4977c2ade764b36f2aa9e07be7af75bfeb8f340e8bff827ac6ed7"
+
+[[exports]]
+name = "FB_LOCO"
+file = "FB_LOCO.st"
+sha256 = "c68dd3aa697bb87e8045369beacd9a2b2621a7815d982966f0c911978b652ba4"
+
+[[exports]]
+name = "FB_TURNOUT"
+file = "FB_TURNOUT.st"
+sha256 = "8f3d2e55a15b2706fc2bec6c34f8a2179ca8bf7d249d1ac762cfcdb774094963"
+
+[[exports]]
+name = "FB_DCC_SIGNAL"
+file = "FB_DCC_SIGNAL.st"
+sha256 = "0126f45bc168cab0e104449ec78f92e4df6b5161f503c9ba5e2dd8437d983492"
+
+[[exports]]
+name = "FB_FEEDBACK"
+file = "FB_FEEDBACK.st"
+sha256 = "ab1a50bdd91da778b59b754febe560d1252cbb3767f0686420a9747d85fb3769"
+
+[[exports]]
+name = "FB_BLOCKS"
+file = "FB_BLOCKS.st"
+sha256 = "ede9462cb51caeac6c93d633c59dfe9d6e15e8a82ad505a6792cb67ec8b44406"
+
+[[exports]]
+name = "FB_TRAIN"
+file = "FB_TRAIN.st"
+sha256 = "34bff0f163a3ef402a11a71107e760b1cb1a08c1042e76ef1f497fc7c2d67c7f"
+
+[[exports]]
+name = "FB_CROSSING"
+file = "FB_CROSSING.st"
+sha256 = "c5db4a4711609d8ea63cc48944900482a1c766e9cad05ab587d7df480c566926"
+
+[[requires]]
+id = "org.procerion.library.serial"
+version = "0.1.1"
